@@ -1,0 +1,29 @@
+# Core Whisper and Audio Processing
+openai-whisper
+torch
+torchaudio
+transformers
+accelerate
+
+# Audio Processing and Enhancement
+pydub
+librosa
+soundfile
+noisereduce
+scipy
+
+# Web Interface
+streamlit
+streamlit-option-menu
+
+# LLM Integration (for future agent development)
+langchain
+langchain-community
+langchain-openai
+
+# Utilities
+requests
+numpy
+pandas
+Pillow
+
